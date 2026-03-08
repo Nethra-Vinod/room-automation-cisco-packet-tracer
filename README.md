@@ -77,6 +77,9 @@ The complete Smart Room Automation System is simulated using Cisco Packet Tracer
 
 The simulation includes IoT sensors connected to a microcontroller and home gateway, which control the connected appliances based on environmental data.
 
+Demo video,
+https://drive.google.com/file/d/1aUS33sk5APS18s4LhzgsGIIN9XNeFzCM/view?usp=drive_link
+
 ---
 
 ## Conclusion
